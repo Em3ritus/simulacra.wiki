@@ -15,3 +15,5 @@ in the main repo.
   console: what every screen, button, color, and setting means and does.
 - **[CYD Console Reference](CYD-Console-Reference)** — quick-lookup tables for status words,
   colors, device classes, and terminology used across the console.
+- **[Glossary](Glossary)** — project-wide terminology: roles, presets, security keys, and
+  detection/learning concepts.
