@@ -28,7 +28,7 @@ Applies to every detected follower, driving both its dot color and its label:
 
 ## Node health
 
-Shown per-node on HOME's fleet strip and at the top of the NODE detail page. If more than one
+Shown per-node on the NODES list page and at the top of the NODE detail page. If more than one
 condition applies, low battery takes priority over degraded (it's shown first).
 
 | Word | Meaning |

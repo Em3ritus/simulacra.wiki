@@ -38,21 +38,14 @@ Two things to know up front:
 
 ## HOME
 
-The console's landing page. Three regions, top to bottom:
+The console's landing page. Two regions, top to bottom:
 
 1. **Top bar.** The Simulacra wordmark on the left. On the right, a one-word **protection posture**
    — the single honest headline for "how are you doing right now." See
    [Protection posture](CYD-Console-Reference#protection-posture) on the Reference page for exactly
    what each word means. If any surveillance hardware (a camera or bodycam signature) is currently
    seen nearby, a small `!N` count appears next to the posture word.
-2. **Fleet strip.** Up to three small cards, one per decoy node currently known to the console.
-   Each card shows: the node's ID (`N0`, `N1`, ...), a colored dot for its health, its current live
-   decoy count, its battery reading (voltage, and percentage if the board has a fuel gauge — blank if
-   it's on USB power), and a health word (see [Node health](CYD-Console-Reference#node-health)). Tap
-   a card to open that node's full [NODE](#node-per-node-telemetry) detail page. If there are more
-   live nodes than there's room to show, tapping the empty part of the strip opens the aggregate
-   [RADAR](#radar) view instead.
-3. **Icon grid.** Seven tiles, each opening one page:
+2. **Icon grid.** Eight tiles, each opening one page:
 
    | Icon label | Opens |
    |---|---|
@@ -63,6 +56,7 @@ The console's landing page. Three regions, top to bottom:
    | LIBRARY | The self-learning library and SD card status |
    | INFO | System console + color/status legend |
    | EXPOSURE | The "what does my own phone leak" self-check |
+   | NODES | The full list of every tracked decoy node |
 
 ## RADAR
 
@@ -239,9 +233,17 @@ is a known, documented limitation, not a bug — having the decoys behave any di
 this one diagnostic screen cleaner isn't worth compromising how realistic they look the rest of the
 time.
 
+## NODES
+
+The full list of every decoy node the console is currently tracking (up to 8). Each row shows a
+node's id, health word, live decoy count, and battery (if present) — the same at-a-glance fields the
+old HOME fleet strip used to show, just as a list instead of cards, so every tracked node is
+reachable, not just the first few. Tap any row to open that node's full
+[NODE](#node-per-node-telemetry) detail page.
+
 ## NODE *(per-node telemetry)*
 
-Reached by tapping a card on HOME's fleet strip. Shows everything the console knows about one
+Reached by tapping a row on the NODES page. Shows everything the console knows about one
 specific decoy board: a health line at the top (see
 [Node health](CYD-Console-Reference#node-health)), then:
 
