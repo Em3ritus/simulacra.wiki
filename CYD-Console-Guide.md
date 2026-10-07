@@ -135,11 +135,11 @@ can't forge one, and the fleet only accepts a command signed by this specific co
 
 | Preset | What it actually does |
 |---|---|
-| **PAUSE** | Freezes identity rotation. Existing fake devices keep transmitting exactly as they are — it doesn't go silent — but nothing new appears and nothing currently on-air expires. |
-| **STEALTH** | A smaller crowd than normal (roughly 40% of the fleet's designed max), unhurried turnover. Lower profile. |
-| **NORMAL** | The firmware's default balance — this is what a freshly flashed board runs. |
-| **DENSE** | Full-size crowd, with identities turning over 1.5× faster than normal. |
-| **MAX** | Full-size crowd, turning over 2.5× faster than normal — the busiest "realistic" setting. |
+| **PAUSE** | Takes the decoys off the air: no Bluetooth adverts and no Wi-Fi probe requests. The crowd keeps aging silently underneath, so when you resume you get the crowd that would have been on air anyway, never an address held across the pause. The ESP-NOW link to the Vigil stays up, so a paused node still shows on the roster (posture `DARK`) and can be resumed from here. |
+| **AUTO** | Sizes each board's crowd from the device density it measures in the room, re-checked at every re-profile, so the fleet matches the place it's actually in. An optional cap bounds how far it can scale. This is what a freshly flashed board runs. |
+| **LOW** | Pins each board at about 25% of its crowd capacity and ignores the room. |
+| **MED** | Pins each board at about 50% of its crowd capacity and ignores the room. |
+| **HIGH** | Pins each board at its full crowd capacity and ignores the room. |
 | **TURBO** | A fundamentally different mode, not a bigger version of the others: every board independently maxes out its own Bluetooth and Wi-Fi radios, abandoning realism entirely in favor of raw volume — see the project's own docs for the full reasoning. Because this is the loudest, most disruptive setting, **sending it requires two taps within 3 seconds** (SEND shows `CONFIRM?` after the first), the same arm/confirm pattern as CLEAR THREATS. |
 
 The console can also show two states that aren't really "presets" you'd select: **CUSTOM** (the fleet

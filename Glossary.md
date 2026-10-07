@@ -32,7 +32,7 @@ Project-wide terminology — roles, architecture, and security concepts used acr
 ## Presets & operating modes
 
 - **Preset** — one of six fleet-wide behavior settings pushed from the Vigil console's CONTROL page:
-  PAUSE, STEALTH, NORMAL, DENSE, MAX, TURBO. See the
+  PAUSE, AUTO, LOW, MED, HIGH, TURBO. See the
   [CYD Console Guide → CONTROL](CYD-Console-Guide#control) for exactly what each one does.
 - **TURBO** — the one preset that isn't a realism setting. Every board independently maxes its own
   BLE and Wi-Fi transmission — no crowd-size matching, no persona coupling — trading realism for raw
